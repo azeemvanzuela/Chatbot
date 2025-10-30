@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Smart Tutor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="nav-left">
+        <h1>JS Smart Tutor</h1>
+    </div>
+    <div class="nav-right">
+        <button id="theme-toggle" class="theme-toggle">
+            <div class="sun"></div>
+            <div class="moon"></div>
+        </button>
+        <img src="https://cdn-icons-png.flaticon.com/128/9408/9408175.png" alt="User" class="profile-icon">
+    </div>
+</nav>
+
+    <div class="chat-container">
+        <div class="chat-card">
+            <div class="chat-header">
+                <img src="https://i.pinimg.com/originals/4b/06/e3/4b06e393fd0647c265b1282b0f006486.gif" alt="Bot Icon" class="bot-avatar">
+                <h2>Welcome to JS Smart Tutor!</h2>
+                <p>Your personal JavaScript learning companion</p>
+            </div>
+
+            <div class="chat-box" id="chat-box">
+                <div class="bot-message">Hi there! What can I help you with?</div>
+            </div>
+
+        
+            <div class="suggestion-boxes" id="suggestion-boxes">
+                <div class="suggestion">Learn JS Basics</div>
+                <div class="suggestion">Show an example</div>
+                <div class="suggestion">Give me a tip</div>
+                <div class="suggestion">Explain a concept</div>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Type your message...">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
